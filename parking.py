@@ -4,7 +4,10 @@ DAILY_CAP = RATE * 5
 MIN_LEN =9
 MAX_LEN = MIN_LEN + 4
 
-
+'''
+محاسبه هزینه 
+‍‍‍چارکینگ را انجام میدهد
+'''
 def patking_fee(hours):
     if hours <= FREE_HOURS:
         return 0
@@ -13,7 +16,9 @@ def patking_fee(hours):
       fee=DAILY_CAP
     return fee
 
-
+'''
+تعداد کاراکتر های ورودی را میشمارد و نتیجه را خروجی میدهد
+'''
 def is_valid_code(code):
    if len(code)<MIN_LEN:
       return False
@@ -23,7 +28,9 @@ def is_valid_code(code):
       return False
    return True
 
-
+'''
+محاسبه تخفیف باشگاه مشتریان را انجام میدهد
+'''
 def member_discount(visits):
    if visits>=6: 
      return 10
