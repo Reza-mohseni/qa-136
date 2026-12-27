@@ -1,0 +1,1061 @@
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ git commit -m "add readme"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean        
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$  git branch -c feture/136-tests
+fatal: a branch named 'feture/136-tests' already exists
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ git stataus
+git: 'stataus' is not a git command. See 'git --help'.
+
+The most similar command is
+        status
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ git branch
+  feture/136-tests
+* main
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ git swiche feture/136-tests
+git: 'swiche' is not a git command. See 'git --help'.
+
+The most similar command is
+        switch
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ git help
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   history    EXPERIMENTAL: Rewrite history
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Set `HEAD` or the index to a known state
+   switch     Switch branches
+   tag        Create, list, delete or verify tags
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ git switch  feture/136-tests
+Switched to branch 'feture/136-tests'
+Your branch is up to date with 'origin/main'.
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git add .
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git commit -m "file parking"
+[feture/136-tests 3c7e682] file parking
+ 1 file changed, 24 insertions(+)
+ create mode 100644 parking.py
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items                                                                                                                
+
+==================================================== no tests ran in 0.02s ===================================================== 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:4: in <module>
+    test_free_fee_136()
+test_parking.py:3: in test_free_fee_136
+    assert patking_fee(1)==0
+           ^^^^^^^^^^^
+E   NameError: name 'patking_fee' is not defined
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - NameError: name 'patking_fee' is not defined
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.12s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\site-packages\_pytest\python.py:528: in importtestmodule
+    mod = import_path(
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\site-packages\_pytest\pathlib.py:640: in import_path
+    importlib.import_module(module_name)
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1406: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1371: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1342: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:938: in _load_unlocked
+    ???
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\site-packages\_pytest\assertion\rewrite.py:176: in exec_module
+    source_hash, co = _rewrite_test(fn, self.config)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\site-packages\_pytest\assertion\rewrite.py:339: in _rewrite_test
+    tree = ast.parse(source, filename=strfn)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\ast.py:46: in parse
+    return compile(source, filename, mode, flags,
+E     File "C:\Users\S7-5\Desktop\New folder\qa-136\test_parking.py", line 1
+E       import patking_fee from parking
+E       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   SyntaxError: Did you mean to use 'from ... import ...' instead?
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.16s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 1 item                                                                                                                 
+
+test_parking.py .                                                                                                         [100%]
+
+====================================================== 1 passed in 0.03s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 1 item                                                                                                                 
+
+test_parking.py .                                                                                                         [100%]
+
+====================================================== 1 passed in 0.02s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:10: in <module>
+    test_free_fee_136()
+test_parking.py:7: in test_free_fee_136
+    assert patking_fee(20)!=30
+E   assert 30 != 30
+E    +  where 30 = patking_fee(20)
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - assert 30 != 30
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.11s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:10: in <module>
+    test_free_fee_136()
+test_parking.py:7: in test_free_fee_136
+    assert patking_fee(20)!=30
+E   assert 30 != 30
+E    +  where 30 = patking_fee(20)
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - assert 30 != 30
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.12s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:10: in <module>
+    test_free_fee_136()
+test_parking.py:7: in test_free_fee_136
+    assert patking_fee(20)!=30
+E   assert 30 != 30
+E    +  where 30 = patking_fee(20)
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - assert 30 != 30
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.10s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:10: in <module>
+    test_free_fee_136()
+test_parking.py:7: in test_free_fee_136
+    assert patking_fee(20) is not 30
+E   assert 30 is not 30
+E    +  where 30 = patking_fee(20)
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - assert 30 is not 30
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.11s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:10: in <module>
+    test_free_fee_136()
+test_parking.py:7: in test_free_fee_136
+    assert patking_fee(20)!=30
+E   assert 30 != 30
+E    +  where 30 = patking_fee(20)
+------------------------------------------------------- Captured stdout -------------------------------------------------------- 
+30
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - assert 30 != 30
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.12s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:10: in <module>
+    test_free_fee_136()
+test_parking.py:7: in test_free_fee_136
+    assert patking_fee(20)!=30
+E   assert 30 != 30
+E    +  where 30 = patking_fee(20)
+------------------------------------------------------- Captured stdout -------------------------------------------------------- 
+30
+=================================================== short test summary info ====================================================
+ERROR test_parking.py - assert 30 != 30
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.13s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 1 item
+
+test_parking.py .                                                                                                         [100%] 
+
+====================================================== 1 passed in 0.03s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:19: in <module>
+    test_is_valid_136()
+test_parking.py:13: in test_is_valid_136
+    assert is_valid_code(8)==0
+           ^^^^^^^^^^^^^^^^
+parking.py:18: in is_valid_code
+    if len(code)<MIN_LEN:
+       ^^^^^^^^^
+E   TypeError: object of type 'int' has no len()
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - TypeError: object of type 'int' has no len()
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.12s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:15: in <module>
+    test_is_valid_136()
+test_parking.py:13: in test_is_valid_136
+    assert is_valid_code(8) is False
+           ^^^^^^^^^^^^^^^^
+parking.py:18: in is_valid_code
+    if len(code)<MIN_LEN:
+       ^^^^^^^^^
+E   TypeError: object of type 'int' has no len()
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - TypeError: object of type 'int' has no len()
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.13s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:15: in <module>
+    test_is_valid_136()
+test_parking.py:13: in test_is_valid_136
+    assert is_valid_code(8) is False
+           ^^^^^^^^^^^^^^^^
+parking.py:18: in is_valid_code
+    if len(code)<MIN_LEN:
+       ^^^^^^^^^
+E   TypeError: object of type 'int' has no len()
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - TypeError: object of type 'int' has no len()
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.13s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 2 items
+
+test_parking.py ..                                                                                                        [100%] 
+
+====================================================== 2 passed in 0.03s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 2 items
+
+test_parking.py ..                                                                                                        [100%] 
+
+====================================================== 2 passed in 0.03s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:16: in <module>
+    test_is_valid_136()
+test_parking.py:14: in test_is_valid_136
+    assert is_valid_code("aaaaaaaaa") is True
+E   AssertionError: assert False is True
+E    +  where False = is_valid_code('aaaaaaaaa')
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - AssertionError: assert False is True
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.11s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:17: in <module>
+    test_is_valid_136()
+test_parking.py:16: in test_is_valid_136
+    assert is_valid_code("aaaaaaaaaaaaaa") is True
+E   AssertionError: assert False is True
+E    +  where False = is_valid_code('aaaaaaaaaaaaaa')
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - AssertionError: assert False is True
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.12s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:18: in <module>
+    test_is_valid_136()
+test_parking.py:17: in test_is_valid_136
+    assert is_valid_code("aaaaaaaaaaaaaaaaaaaa") is True
+E   AssertionError: assert False is True
+E    +  where False = is_valid_code('aaaaaaaaaaaaaaaaaaaa')
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - AssertionError: assert False is True
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.12s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 2 items
+
+test_parking.py ..                                                                                                        [100%] 
+
+====================================================== 2 passed in 0.03s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:21: in <module>
+    test_is_valid_136()
+test_parking.py:18: in test_is_valid_136
+    assert is_valid_code("123456789") is True
+E   AssertionError: assert False is True
+E    +  where False = is_valid_code('123456789')
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - AssertionError: assert False is True
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.11s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 0 items / 1 error
+
+============================================================ ERRORS ============================================================
+_______________________________________________ ERROR collecting test_parking.py _______________________________________________ 
+test_parking.py:21: in <module>
+    test_is_valid_136()
+test_parking.py:18: in test_is_valid_136
+    assert is_valid_code("") is True
+E   AssertionError: assert False is True
+E    +  where False = is_valid_code('')
+=================================================== short test summary info ==================================================== 
+ERROR test_parking.py - AssertionError: assert False is True
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.12s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 2 items
+
+test_parking.py ..                                                                                                        [100%] 
+
+====================================================== 2 passed in 0.03s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git add -m "add file tests"
+error: unknown switch `m'
+usage: git add [<options>] [--] <pathspec>...
+
+    -n, --[no-]dry-run    dry run
+    -v, --[no-]verbose    be verbose
+
+    -i, --[no-]interactive
+                          interactive picking
+    -p, --[no-]patch      select hunks interactively
+    --[no-]auto-advance   auto advance to the next file when selecting hunks interactively
+    -U, --unified <n>     generate diffs with <n> lines context
+    --inter-hunk-context <n>
+                          show context between diff hunks up to the specified number of lines
+    -e, --[no-]edit       edit current diff and apply
+    -f, --[no-]force      allow adding otherwise ignored files
+    -u, --[no-]update     update tracked files
+    --[no-]renormalize    renormalize EOL of tracked files (implies -u)
+    --[no-]resolved       add conflict-resolved tracked files
+    -N, --[no-]intent-to-add
+                          record only the fact that the path will be added later
+    -A, --[no-]all        add changes from all tracked and untracked files
+    --[no-]ignore-removal ignore paths removed in the working tree (same as --no-all)
+    --[no-]refresh        don't add, only refresh the index
+    --[no-]ignore-errors  just skip files which cannot be added because of errors
+    --[no-]ignore-missing check if - even missing - files are ignored in dry run
+    --[no-]sparse         allow updating entries outside of the sparse-checkout cone
+    --[no-]chmod (+|-)x   override the executable bit of the listed files
+    --[no-]pathspec-from-file <file>
+                          read pathspec from file
+    --[no-]pathspec-file-nul
+                          with --pathspec-from-file, pathspec elements are separated with NUL character
+
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git add .
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git commit -m "add file tests"
+[feture/136-tests f6a0520] add file tests
+ 3 files changed, 21 insertions(+)
+ create mode 100644 __pycache__/parking.cpython-314.pyc
+ create mode 100644 __pycache__/test_parking.cpython-314-pytest-9.2.0.pyc
+ create mode 100644 test_parking.py
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 2 items / 1 error
+
+============================================================ ERRORS ============================================================
+______________________________________________ ERROR collecting test_discount.py _______________________________________________ 
+test_discount.py:8: in <module>
+    test_member_discount_136()
+test_discount.py:5: in test_member_discount_136
+    assert member_discount(5)==0
+E   assert None == 0
+E    +  where None = member_discount(5)
+=================================================== short test summary info ==================================================== 
+ERROR test_discount.py - assert None == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.14s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 3 items                                                                                                                
+
+test_discount.py .                                                                                                        [ 33%]
+test_parking.py ..                                                                                                        [100%] 
+
+====================================================== 3 passed in 0.03s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 3 items                                                                                                                
+
+test_discount.py .                                                                                                        [ 33%] 
+test_parking.py ..                                                                                                        [100%] 
+
+====================================================== 3 passed in 0.02s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 3 items                                                                                                                
+
+test_discount.py .                                                                                                        [ 33%] 
+test_parking.py ..                                                                                                        [100%] 
+
+====================================================== 3 passed in 0.02s =======================================================
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 2 items / 1 error
+
+============================================================ ERRORS ============================================================
+______________________________________________ ERROR collecting test_discount.py _______________________________________________ 
+ImportError while importing test module 'C:\Users\S7-5\Desktop\New folder\qa-136\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-5\Desktop\New folder\qa-136\parking.py)        
+=================================================== short test summary info ==================================================== 
+ERROR test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.10s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git add .
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git commit -m "add tests_discount.py"
+[feture/136-tests 332b947] add tests_discount.py
+ 6 files changed, 19 insertions(+), 2 deletions(-)
+ create mode 100644 __pycache__/test_discount.cpython-314-pytest-9.2.0.pyc
+ create mode 100644 test_discount.py
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-5\Desktop\New folder\qa-136
+collected 3 items                                                                                                                
+
+test_discount.py .                                                                                                        [ 33%] 
+test_parking.py ..                                                                                                        [100%]
+
+====================================================== 3 passed in 0.02s ======================================================= 
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git commit -m "add tests_discount.py true"
+On branch feture/136-tests
+Your branch is ahead of 'origin/main' by 3 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   __pycache__/parking.cpython-314.pyc
+        modified:   parking.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git add .
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git commit -m "add tests_discount.py true"
+[feture/136-tests 3d98dc2] add tests_discount.py true
+ 2 files changed, 5 insertions(+), 5 deletions(-)
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git add .
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git commit -m "add readmi fainaly"
+[feture/136-tests 3d803f9] add readmi fainaly
+ 1 file changed, 10 insertions(+), 3 deletions(-)
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git push
+fatal: The upstream branch of your current branch does not match
+the name of your current branch.  To push to the upstream branch
+on the remote, use
+
+    git push origin HEAD:main
+
+To push to the branch of the same name on the remote, use
+
+    git push origin HEAD
+
+To choose either option permanently, see push.default in 'git help config'.
+
+To avoid automatically configuring an upstream branch when its name
+won't match the local branch, see option 'simple' of branch.autoSetupMerge
+in 'git help config'.
+
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git push origin/feture/136-tests
+fatal: 'origin/feture/136-tests' is not a valid push target
+hint: Did you mean to use: git push origin feture/136-tests?
+hint: Disable this message with "git config set advice.pushRepoLooksLikeRef false"
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git push
+fatal: The upstream branch of your current branch does not match
+the name of your current branch.  To push to the upstream branch
+on the remote, use
+
+    git push origin HEAD:main
+
+To push to the branch of the same name on the remote, use
+
+    git push origin HEAD
+
+To choose either option permanently, see push.default in 'git help config'.
+
+To avoid automatically configuring an upstream branch when its name
+won't match the local branch, see option 'simple' of branch.autoSetupMerge
+in 'git help config'.
+
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git push origin/main
+fatal: 'origin/main' is not a valid push target
+hint: Did you mean to use: git push origin main?
+hint: Disable this message with "git config set advice.pushRepoLooksLikeRef false"
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git push -u origin feture/136-tests
+Enumerating objects: 27, done.
+Counting objects: 100% (27/27), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (26/26), done.
+Writing objects: 100% (26/26), 5.21 KiB | 2.61 MiB/s, done.
+Total 26 (delta 11), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (11/11), done.
+remote:
+remote: Create a pull request for 'feture/136-tests' on GitHub by visiting:
+remote:      https://github.com/Reza-mohseni/qa-136/pull/new/feture/136-tests
+remote:
+To https://github.com/Reza-mohseni/qa-136.git
+ * [new branch]      feture/136-tests -> feture/136-tests
+branch 'feture/136-tests' set up to track 'origin/feture/136-tests'.
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git add .
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git commit -m "add readmi fainaly"
+[feture/136-tests 2b9c8bf] add readmi fainaly
+ 2 files changed, 21 insertions(+)
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 737 bytes | 737.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/Reza-mohseni/qa-136.git
+   3d803f9..2b9c8bf  feture/136-tests -> feture/136-tests
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git -h
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   history    EXPERIMENTAL: Rewrite history
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Set `HEAD` or the index to a known state
+   switch     Switch branches
+   tag        Create, list, delete or verify tags
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (feture/136-tests)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$ git pull
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 903 bytes | 180.00 KiB/s, done.
+From https://github.com/Reza-mohseni/qa-136
+   c805f4d..be6a314  main       -> origin/main
+Updating c805f4d..be6a314
+Fast-forward
+ README.md                                          |  13 ++++++
+ __pycache__/parking.cpython-314.pyc                | Bin 0 -> 1018 bytes
+ .../test_discount.cpython-314-pytest-9.2.0.pyc     | Bin 0 -> 3383 bytes
+ .../test_parking.cpython-314-pytest-9.2.0.pyc      | Bin 0 -> 9670 bytes
+ parking.py                                         |  46 +++++++++++++++++++++
+ test_discount.py                                   |   9 ++++
+ test_parking.py                                    |  22 ++++++++++
+ 7 files changed, 90 insertions(+)
+ create mode 100644 __pycache__/parking.cpython-314.pyc
+ create mode 100644 __pycache__/test_discount.cpython-314-pytest-9.2.0.pyc
+ create mode 100644 __pycache__/test_parking.cpython-314-pytest-9.2.0.pyc
+ create mode 100644 parking.py
+ create mode 100644 test_discount.py
+ create mode 100644 test_parking.py
+
+S7-5@SITE7-5 UCRT64 ~/Desktop/New folder/qa-136 (main)
+$
+
+
+
+
+
+
+
+
+
+
+
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git add .
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git commit -m "add readme"
+Author identity unknown
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+Omit --global to set the identity only in this repository.
+fatal: unable to auto-detect email address (got 'S7-5@SITE7-5.(none)')
+PS C:\Users\S7-5\Desktop\New folder\qa-136>   git config --local user.name "Reza Mohseni"
+PS C:\Users\S7-5\Desktop\New folder\qa-136>   git config --local user.email "mohseni.rezaofficial@gmail.com"
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git commit -m "add readme"
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git push origin main      
+Everything up-to-date
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git commit -m "add readme"
+On branch main
+Your branch is up to date with 'origin/main'.
+nothing to commit, working tree clean
+Your branch is up to date with 'origin/main'.
+
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git commit -m "add readme"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git push origin main
+Everything up-to-date
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git add .
+[main c805f4d] add readme
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git push origin main      
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 317 bytes | 317.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Reza-mohseni/qa-136.git
+   736a06b..c805f4d  main -> main
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git -h
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   history    EXPERIMENTAL: Rewrite history
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Set `HEAD` or the index to a known state
+   tag        Create, list, delete or verify tags
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git branch -h
+usage: git branch [<options>] [-r | -a] [--merged] [--no-merged] [(--forked <branch>)...]
+   or: git branch [<options>] [-f] [--recurse-submodules] <branch-name> [<start-point>]
+   or: git branch [<options>] [-l] [<pattern>...]
+   or: git branch [<options>] [-r] (-d | -D) <branch-name>...
+   or: git branch [<options>] (-m | -M) [<old-branch>] <new-branch>
+   or: git branch [<options>] (-c | -C) [<old-branch>] <new-branch>
+   or: git branch [<options>] [-r | -a] [--points-at]
+   or: git branch [<options>] [-r | -a] [--format]
+   or: git branch [<options>] (--delete-merged <pattern>)... [<branch-pattern>...]
+
+Generic options
+    -v, --[no-]verbose    show hash and subject, give twice for upstream branch
+    -q, --[no-]quiet      suppress informational messages
+    -t, --[no-]track[=(direct|inherit)]
+                          set branch tracking configuration
+    -u, --[no-]set-upstream-to <upstream>
+                          change the upstream info
+    --[no-]unset-upstream unset the upstream info
+    --[no-]color[=<when>] use colored output
+    -r, --remotes         act on remote-tracking branches
+    --contains <commit>   print only branches that contain the commit
+    --no-contains <commit>
+                          print only branches that don't contain the commit
+    --[no-]abbrev[=<n>]   use <n> digits to display object names
+
+Specific git-branch actions:
+    -a, --all             list both remote-tracking and local branches
+    -d, --[no-]delete     delete fully merged branch
+    -D                    delete branch (even if not merged)
+    -m, --[no-]move       move/rename a branch and its reflog
+    -M                    move/rename a branch, even if target exists
+    --[no-]omit-empty     do not output a newline after empty formatted refs
+    -c, --[no-]copy       copy a branch and its reflog
+    -C                    copy a branch, even if target exists
+    -l, --[no-]list       list branch names
+    --[no-]show-current   show current branch name
+    --[no-]create-reflog  create the branch's reflog
+    --[no-]edit-description
+                          edit the description for the branch
+    --delete-merged <pattern>
+                          delete merged branches whose upstream matches <pattern> (repeatable)
+    --[no-]dry-run        with --delete-merged, only print which branches would be deleted
+    -f, --[no-]force      force creation, move/rename, deletion
+    --merged <commit>     print only branches that are merged
+    --no-merged <commit>  print only branches that are not merged
+    --forked <branch>     print only branches whose upstream matches <branch> (repeatable)
+    --[no-]sort <key>     field name to sort on
+    --[no-]points-at <object>
+                          print only branches of the object
+    -i, --[no-]ignore-case
+                          sorting and filtering are case insensitive
+    --[no-]recurse-submodules
+                          recurse through submodules
+    --[no-]format <format>
+                          format to use for the output
+
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git branch -c feture/136-tests
+PS C:\Users\S7-5\Desktop\New folder\qa-136> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\S7-5\Desktop\New folder\qa-136>
