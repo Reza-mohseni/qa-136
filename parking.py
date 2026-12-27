@@ -24,8 +24,8 @@ def is_valid_code(code):
    return True
 
 
-# def member_discount(visits):
-#    if visits>=6: 
-#      return 10
-#    if visits < 6:
-#       return 0
+def member_discount(visits):
+   if visits>=6: 
+     return 10
+   if visits < 6:
+      return 0
