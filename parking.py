@@ -7,6 +7,9 @@ MAX_LEN = MIN_LEN + 4
 '''
 محاسبه هزینه 
 ‍‍‍چارکینگ را انجام میدهد
+
+ورودی باید تعداد ساعت حضور در 
+چارکینگ باشد
 '''
 def patking_fee(hours):
     if hours <= FREE_HOURS:
@@ -18,6 +21,9 @@ def patking_fee(hours):
 
 '''
 تعداد کاراکتر های ورودی را میشمارد و نتیجه را خروجی میدهد
+
+
+ورودی یک رشته میگیرید 
 '''
 def is_valid_code(code):
    if len(code)<MIN_LEN:
@@ -30,6 +36,8 @@ def is_valid_code(code):
 
 '''
 محاسبه تخفیف باشگاه مشتریان را انجام میدهد
+
+ورودی تعداد بازدید میگیرد
 '''
 def member_discount(visits):
    if visits>=6: 
